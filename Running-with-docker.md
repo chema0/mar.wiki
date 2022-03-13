@@ -71,6 +71,8 @@ docker-compose build --no-cache
 docker-compose up
 ```
 
+## Analyse and persist models
+
 In order to have some models to work with, we run the following script:
 
 ```
