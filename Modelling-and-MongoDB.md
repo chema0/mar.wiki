@@ -13,4 +13,4 @@ db.models.findOne() # we list one of the many models stored
 db.models.findMany()
 ```
 
-For more documentation about Mongo and its tools, refer to [MongoDB Documentation](https://docs.mongodb.com/)
+For more documentation about Mongo and its tools, refer to [MongoDB Documentation](https://docs.mongodb.com/).
