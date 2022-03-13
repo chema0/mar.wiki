@@ -42,7 +42,7 @@ networks:
 
 Here we build and run the main services of the application, as well as the volumes and network configuration for its correct behaviour. The steps are the following:
 
-1. First we need to have compiled the mar project with Maven if we have not done it before (in the main folder of the project, $REPO_MAR):
+1. First we need to have compiled the mar project with Maven if we have not done it before (in the main folder of the project, **$REPO_MAR**):
 
 ```
 mvn package
@@ -56,6 +56,7 @@ mvn -Dmaven.test.skip=true package
 ```
 cd graphql-docker
 ./compile-modules.sh
+```
 
 3. Before running docker compose files, we create the needed volume (if we try to create the volume and already exists Docker assumes you want to re-use the existing volume and does not return an error):
 
