@@ -58,13 +58,7 @@ cd graphql-docker
 ./compile-modules.sh
 ```
 
-3. Before running docker compose files, we create the needed volume (if we try to create the volume and already exists Docker assumes you want to re-use the existing volume and does not return an error):
-
-```
-docker volume create mar_data
-```
-
-4. Finally (these commands are used so much as to build and run for the first time as for restarting the services once created:
+3. Finally (these commands are used so much as to build and run for the first time as for restarting the services once created:
 
 ```
 docker-compose build --no-cache
